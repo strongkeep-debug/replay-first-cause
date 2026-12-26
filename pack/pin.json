@@ -1,0 +1,17 @@
+{
+  "license": "Apache-2.0",
+  "sha256": "4cf73aa085d1b944a4b7f4f644399f5ac1f9f73a88496025d1a913847f81cd59",
+  "stateRoot": "sha256-5b457c941dc97e4984dc97241aef5b2d3eba43e41bc50e45ef17e2a3babcd5d8",
+  "policySha256": "5193117425ca38a311831e83f98671c260bea6b1746d52b5fc6aa2d8b658ffd9",
+  "cards": {
+    "clean.md": "4451b5a16a6390f21cfe108c95b09e44cfe8d8fd1bcec5d0fedc101d5b38ebcf",
+    "double-effect.md": "2ed047096759e7437d9af6cb67a9eb392319932c6f63c83e321bc2c759b7fb3e",
+    "input-drift.md": "49590cc12b31d1a3e1f8af803dac568f3655dcdf150775ccd7f78d9df79c2c03",
+    "missed-effect.md": "f37b43610b53341efaebd411bec533a8eb899dcf0964525e2101b89b1ec363c9",
+    "phantom-effect.md": "7294a50e09ae188d264cc750263309023567e28d643dd0a40c71967da617bd83",
+    "prediction-open.md": "ff82f6502e6962f535d046583fe0840099c6e72d3ac678eba991fc44cdfc7ca0",
+    "repaired.md": "960cc5a82fac435857ddb2b4412f3c4fe16252f21f30e5d284296d0dea9ccad3",
+    "state-divergence.md": "9ecf03e7812f1204cde90013b8869edb5a32b6b346c5177f35c480753e17b754",
+    "trace-gap.md": "ed6acc6f2d1ee9ba0d66cfd6fd2c370805ebfb5bac844b604d9032da6ca97586"
+  }
+}

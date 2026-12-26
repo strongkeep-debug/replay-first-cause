@@ -1,0 +1,15 @@
+{
+  "format": "lane-v1",
+  "horizon": 3,
+  "reference": [1, 1, 1],
+  "records": [
+    { "seq": 1, "op": "step", "tick": 1, "input": 1, "confirmed": true, "position": 1, "score": 0, "goal": false },
+    { "seq": 2, "op": "step", "tick": 2, "input": 1, "confirmed": true, "position": 2, "score": 0, "goal": false },
+    { "seq": 3, "op": "step", "tick": 3, "input": 1, "confirmed": false, "position": 0, "score": 1, "goal": true },
+    { "seq": 4, "op": "play", "from": 3 },
+    { "seq": 5, "op": "restore", "to": 1 },
+    { "seq": 6, "op": "step", "tick": 2, "input": 1, "confirmed": true, "position": 2, "score": 0, "goal": false },
+    { "seq": 7, "op": "step", "tick": 3, "input": 1, "confirmed": true, "position": 0, "score": 1, "goal": true },
+    { "seq": 8, "op": "play", "from": 7 }
+  ]
+}
